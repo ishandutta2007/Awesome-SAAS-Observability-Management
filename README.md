@@ -45,7 +45,7 @@ The **SaaS Management Platform (SMP)** market is estimated at **$4.2B (2024)** g
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Uptime Kuma (`louislam/uptime-kuma`)](https://github.com/louislam/uptime-kuma)** [![Stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers) | 58k+ | Self-hosted open-source availability and synthetic endpoint monitors used to track real-time uptime, API latency, and SLA compliance of critical external SaaS vendors. |
 | **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers) | 62k+ | Open-source business intelligence platform connecting to Steampipe, CloudQuery, or ERP databases to visualize SaaS spend trends, unused seats, and Shadow IT metrics. |
@@ -74,7 +74,7 @@ The **SaaS Management Platform (SMP)** market is estimated at **$4.2B (2024)** g
 | **[MidPoint (`Evolveum/midpoint`)](https://github.com/Evolveum/midpoint)** [![Stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers) | 2.1k+ | Enterprise open-source Identity Governance and Administration (IGA) platform automating cross-app user provisioning, role-based entitlements, and periodic access reviews. |
 | **[Apache Syncope (`apache/syncope`)](https://github.com/apache/syncope)** [![Stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers) | 1.2k+ | Mature Apache top-level open-source identity management and governance system orchestrating user lifecycles, SaaS connectors, and compliance audits. |
 
-> **Sorting:** Projects sorted by **GitHub stars (descending)** — most popular/battle-tested first. Badges link directly to each repo's stargazers page.
+> **Sorting:** Projects sorted by **GitHub_Stars (descending)** — most popular/battle-tested first. Badges link directly to each repo's stargazers page.
 
 ### 🔍 Additional Strong Open-Source Options
 
